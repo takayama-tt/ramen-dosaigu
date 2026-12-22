@@ -385,4 +385,6 @@ MVPでは今日の時間帯で探せるようにし、本リリースで1週間�
 
 https://www.figma.com/design/eimwjbAwIYaaCNgNK9igoe/%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E3%81%A9%E3%81%95%E8%A1%8C%E3%81%90?node-id=23-776&t=02WjMCNEe2VwAoh9-0
 
+## ER図
 
+https://drive.google.com/file/d/1blo2SWQMix5lK3m-hJqAnYNDWM8OrvuB/view?usp=sharing
